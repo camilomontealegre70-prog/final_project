@@ -1,0 +1,39 @@
+<!--
+  Name: Camilo Montealegre
+  Date: December 6, 2026
+  Description: Contact page: email, LinkedIn and message form
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Camilo Montealegre Portfolio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="index.html">CAMILO MONTEALEGRE</a>
+<nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="experience.html">Experience</a></li><li><a href="contact.html" class="active" aria-current="page">Contact</a></li></ul></nav>
+</header>
+<main id="main">
+<p class="crumbs"><a href="index.html">Home</a> / Contact</p>
+<h1>Contact</h1>
+<div class="card"><p>For questions about my projects or professional opportunities:</p>
+<p>Email: <a href="mailto:camilomontealegre70@gmail.com">camilomontealegre70@gmail.com</a></p>
+<p><a class="btn" href="mailto:camilomontealegre70@gmail.com?subject=Portfolio%20inquiry">Email Me</a><a class="btn alt" href="https://www.linkedin.com/in/camilo-m-114701319/" target="_blank" rel="noopener">LinkedIn Profile</a></p></div>
+<div class="card"><h2>Send a message</h2>
+<form action="mailto:camilomontealegre70@gmail.com" method="post" enctype="text/plain">
+<label for="name">Name</label><input id="name" name="name" type="text" required>
+<label for="email">Your email</label><input id="email" name="email" type="email" required>
+<label for="topic">Topic</label><select id="topic" name="topic"><option>Project question</option><option>Internship opportunity</option><option>Other</option></select>
+<label for="msg">Message</label><textarea id="msg" name="message" rows="5" required></textarea>
+<p><button class="btn" type="submit">Send</button></p></form></div>
+</main>
+<footer>
+<p>&copy; 2026 Camilo Montealegre &middot; FIU COP 3835</p>
+<p><a href="sitemap.html">Site Map</a> <a href="#main">Back to top</a> <a href="index.html">Home</a></p>
+</footer>
+</body>
+</html>
